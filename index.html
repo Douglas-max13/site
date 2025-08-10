@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Loja de Móveis</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Minha Loja</div>
+    <nav>
+        <div class="dropdown">
+            <a href="#">Salas</a>
+            <div class="dropdown-content" style="display:none;">
+                <a href="#">Sofás</a>
+                <a href="#">Poltronas</a>
+                <a href="#">Racks</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <a href="#">Quartos</a>
+            <div class="dropdown-content" style="display:none;">
+                <a href="#">Camas</a>
+                <a href="#">Guarda-roupas</a>
+            </div>
+        </div>
+        <a href="#">Escritório</a>
+        <a href="#">Promoções</a>
+    </nav>
+    <div class="search">
+        <input type="text" placeholder="Buscar produtos...">
+    </div>
+    <div class="icons">
+        <span>👤</span>
+        <span>❤</span>
+        <span>🛒</span>
+    </div>
+</header>
+
+<section class="banner">
+    <img src="banner.jpg" alt="Promoção de Sofás">
+    <button>Compre Agora</button>
+</section>
+
+<section class="destaques">
+    <h2>Destaques</h2>
+    <div style="display: flex; align-items: center; justify-content: center;">
+        <button id="carrossel-prev">◀</button>
+        <div class="carrossel">
+            <div class="produto">
+                <img src="sofa.jpg" alt="Sofá">
+                <p>Sofá 3 Lugares</p>
+                <span>R$ 1.299,00</span>
+                <button>Comprar</button>
+            </div>
+            <div class="produto">
+                <img src="poltrona.jpg" alt="Poltrona">
+                <p>Poltrona Decorativa</p>
+                <span>R$ 499,00</span>
+                <button>Comprar</button>
+            </div>
+            <!-- Adicione mais produtos se quiser -->
+        </div>
+        <button id="carrossel-next">▶</button>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-info">
+        <p>Endereço: Rua Exemplo, 123 - Centro</p>
+        <p>Telefone: (11) 99999-9999</p>
+        <p>Email: contato@minhaloja.com</p>
+    </div>
+    <div class="footer-links">
+        <a href="#">Sobre</a>
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Trocas e Devoluções</a>
+    </div>
+    <div class="social">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+    </div>
+    <p>© 2025 Minha Loja de Móveis</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
